@@ -1,11 +1,16 @@
 body {
-    background-color: lightblue;
+    background-color: white;
 }
 
-h1 {
-    color: red;
+#title {
+   color: blue;
+    text-align: centre;
 }
 
-p {
-    color: green;
+.intro {
+    color: grey;
+}
+
+.description {
+    color: red
 }
