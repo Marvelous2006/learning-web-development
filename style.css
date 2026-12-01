@@ -1,24 +1,12 @@
-* {
-    font-family: arial, sans-serifs;
-}
-
-input[type="password"] {
-    background-color: lightyellow;
-}
-
-input[type="email"] {
-  background-color: lightblue;
-}
-
-p {
+.products p {
     color: green;
 }
-
-button {
-    background-color: green;
-    color: white;
+.products > p {
+    font-weight: bold;
 }
-
-h1, h2 {
-    color: darkblue;
+h1 + p {
+    color: red;
+}
+h1 ~ p {
+    text-align: center;
 }
