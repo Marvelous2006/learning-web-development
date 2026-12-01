@@ -1,12 +1,17 @@
-.products p {
-    color: green;
+body {
+    background-color: #FAF6F0;
 }
-.products > p {
-    font-weight: bold;
+h1 {
+    color: #1A1412;
 }
-h1 + p {
-    color: red;
+h2 {
+    color: rgb(158, 90, 42);
 }
-h1 ~ p {
-    text-align: center;
+p {
+    color: gray;
 }
+button {
+    background-color: #9E5A2A;
+    color: rgb(255, 255, 255);
+}
+    
