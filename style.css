@@ -2,16 +2,19 @@ body {
     background-color: #FAF6F0;
 }
 h1 {
-    color: #1A1412;
+    color: hsl(30, 70%, 25%);
 }
 h2 {
-    color: rgb(158, 90, 42);
+    color: hsl(30, 70%, 40%);
 }
 p {
-    color: gray;
+    color: rgba(0, 0, 0, 0.6);
+}
+.offer {
+    background-color: hsla(30, 70%, 50%, 0.3)
 }
 button {
-    background-color: #9E5A2A;
+    background-color: hsl(30, 70%, 35%);
     color: rgb(255, 255, 255);
 }
     
